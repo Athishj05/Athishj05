@@ -1,5 +1,4 @@
 <!-- ===================== HEADER ===================== --><p align="center">
-  <img src="./coding.gif" width="800" alt="Coding Banner">
 </p><h1 align="center">Hi 👋, I'm Athish </h1><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;Python+Developer;Machine+Learning+Enthusiast;Software+Development+Enthusiast;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG">
 </p><p align="center">
