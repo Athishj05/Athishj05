@@ -66,32 +66,7 @@
 
 «Python project for managing student information using file handling and structured data.»
 
----
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Athishj05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Athishj05&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180">
-</p>---
-
-🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Athishj05&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</p>---
-
-🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Athishj05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies">
-</p>---
-
-📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Athishj05&theme=tokyo-night&hide_border=true" alt="Contribution Graph">
-</p>---
 
 📚 Currently Learning
 
@@ -122,9 +97,6 @@
 ---
 
 📫 Reach Me
-
-<p align="center">  <a href="https://github.com/Athishj05">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>  <a href="https://www.linkedin.com/in/athish-j-s-9b37a62b4/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>  <a href="mailto:athishj05@gmail.com">
