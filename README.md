@@ -1,110 +1,115 @@
-<!-- ===================== HEADER ===================== --><p align="center">
-</p><h1 align="center">Hi 👋, I'm Athish </h1><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;Python+Developer;Machine+Learning+Enthusiast;Software+Development+Enthusiast;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG">
-</p><p align="center">
-  <a href="https://github.com/Athishj05">
-    <img src="https://komarev.com/ghpvc/?username=Athishj05&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
-  </a>
-  <a href="https://github.com/Athishj05?tab=followers">
-    <img src="https://img.shields.io/github/followers/Athishj05?label=Followers&style=flat&color=blue" alt="GitHub Followers">
-  </a>
-</p>---
+# Hi 👋, I'm Athish
 
-💫 About Me
-
-🎓 I'm an Information Technology student at Panimalar Engineering College.
-
-💻 I'm passionate about Data Science, Python, Machine Learning, and Software Development.
-
-🧠 I enjoy solving programming problems, learning new technologies, and building practical projects.
-
-🚀 Currently
-
-- 🌱 Learning Data Science, Machine Learning, Python, SQL & Pandas
-- 📊 Exploring NumPy, Pandas, Matplotlib & Data Analysis
-- 💻 Practicing Data Structures & Algorithms
-- 🔨 Building real-world projects
-- 🧠 Improving my problem-solving skills
-- 🎯 Working towards becoming a Data Scientist / Software Engineer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;Python+Developer;Machine+Learning+Enthusiast;Data+Analytics+Enthusiast;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG">
+</p>
 
 ---
 
-🛠️ Tech Stack
+## 💫 About Me
 
-🐍 Python & Data Science
+🎓 Information Technology student at **Panimalar Engineering College**.
+
+💻 Passionate about Data Science, Python, Machine Learning, and Data Analytics.
+
+🧠 Interested in transforming raw data into meaningful insights and developing intelligent solutions.
+
+🚀 Enjoy building practical projects, solving programming challenges, and exploring new technologies.
+
+🎯 Aspiring to become a Data Scientist and continuously improve my technical skills.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+</p>
+
+### 🗄️ Database
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+</p>
+
+### 📊 Data Science & Analytics
+
+<p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white">
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white">
-</p>☕ Programming Languages
+</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</p>🔧 Tools
+### 🔧 Tools & Platforms
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white">
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white">
-</p>---
-
-🚀 Featured Projects
-
-📚 Library Management System
-
-«Python-based application for managing books, users, issue and return operations.»
-
-🎓 Student Record System
-
-«Python project for managing student information using file handling and structured data.»
-
-
-
-📚 Currently Learning
-
-🐍 Python & Data Science
-   ├── NumPy
-   ├── Pandas
-   ├── Matplotlib
-   └── Data Analysis
-
-🤖 Machine Learning
-   ├── Supervised Learning
-   ├── Unsupervised Learning
-   └── Model Evaluation
-
-🗄️ SQL
-   ├── Queries
-   ├── JOINs
-   ├── Aggregations
-   └── Data Analysis
-
-🧠 DSA
-   ├── Arrays
-   ├── Strings
-   ├── HashMaps
-   ├── Stack & Queue
-   └── Problem Solving
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</p>
 
 ---
 
-📫 Reach Me
-  </a>  <a href="https://www.linkedin.com/in/athish-j-s-9b37a62b4/">
+## 🚀 Featured Projects
+
+### 🏠 House Price Prediction
+Machine Learning project that predicts house prices based on different property features using regression techniques.
+
+### 💰 Employee Salary Prediction
+A predictive model that estimates employee salaries based on relevant input features using Machine Learning.
+
+### ✍️ Handwritten Digit Recognition
+A Machine Learning project that recognizes handwritten digits using image data and classification techniques.
+
+### 🏥 Medical Insurance Cost Prediction
+A regression-based project that estimates medical insurance charges based on individual characteristics.
+
+### 💳 Loan Approval Prediction
+A classification project that predicts loan approval based on applicant information and financial attributes.
+
+---
+
+## 📚 Areas of Interest
+
+- 📊 Data Science & Data Analytics
+- 🤖 Machine Learning
+- 📈 Data Visualization
+- 🧮 Statistical Analysis
+- 🐍 Python Programming
+- 🗄️ Database Management
+
+---
+
+## 📫 Reach Me
+
+<p>
+  <a href="https://www.linkedin.com/in/athish-j-s-9b37a62b4/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>  <a href="mailto:athishj05@gmail.com">
+  </a>
+  <a href="mailto:athishj05@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a></p>---
+  </a>
+  <a href="https://github.com/Athishj05">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+---
 
 <p align="center">
-  <b>Thanks for visiting my profile! 🚀</b>
-</p><p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
-</p><!-- ===================== END ===================== -->
+  <b>✨ Turning Data into Insights, One Project at a Time! 🚀</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
